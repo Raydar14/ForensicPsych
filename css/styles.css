@@ -343,6 +343,37 @@ p { margin: 0 0 1rem; }
 .fee-table td.price.soft { color: var(--muted); }
 .ledger .book { margin-top: 1.25rem; }
 
+/* Hoverable eval name: shows a short definition as a tooltip */
+.eval {
+  position: relative;
+  cursor: help;
+  border-bottom: 1px dotted var(--muted);
+}
+.eval:hover::after,
+.eval:focus-visible::after {
+  content: attr(data-desc);
+  position: absolute;
+  left: 0;
+  top: calc(100% + 0.5rem);
+  z-index: 20;
+  width: min(420px, calc(100vw - 2rem));
+  padding: 0.85rem 1rem;
+  background: var(--ink-deep);
+  color: #e9edf2;
+  font-family: var(--sans);
+  font-size: 0.88rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+  text-transform: none;
+  border-left: 3px solid var(--brass);
+  border-radius: var(--radius);
+  box-shadow: 0 10px 24px rgba(17, 32, 47, 0.25);
+  white-space: normal;
+  pointer-events: none;
+}
+.eval:focus-visible { outline: none; }
+
 .fees-note {
   font-family: var(--mono);
   font-size: 0.74rem;
