@@ -11,10 +11,6 @@
   var SITE = {
     brand: "Powers of Forensic Minds",
     brandSub: "Forensic Psychology",
-    // Live logo from your current site's CDN, works immediately.
-    // To fully cut ties with WordPress, download it to images/logo.jpg
-    // and change this line to "images/logo.jpg" (see README).
-    logo: "https://i0.wp.com/forensicpsychfl.com/wp-content/uploads/2023/12/cropped-fm-192-small-logo-head-only.jpg?fit=141%2C152&ssl=1",
     phone: "850-807-9801",
     phoneHref: "tel:850-807-9801",
     email: "info@drpowerstherapy.com",
@@ -32,7 +28,6 @@
   var header =
     '<div class="wrap"><div class="bar">' +
       '<a class="brand" href="index.html" aria-label="' + SITE.brand + ' home">' +
-        '<img src="' + SITE.logo + '" alt="" width="34" height="37">' +
         '<span class="brand-name">' + SITE.brand +
           '<small>' + SITE.brandSub + '</small>' +
         '</span>' +
@@ -53,7 +48,6 @@
       '<div class="cols">' +
         '<div>' +
           '<a class="brand" href="index.html">' +
-            '<img src="' + SITE.logo + '" alt="" width="34" height="37">' +
             '<span class="brand-name">' + SITE.brand + '</span>' +
           '</a>' +
           '<p>Experienced licensed forensic psychologist providing services across Florida and most other PSYPACT states.</p>' +
@@ -71,7 +65,7 @@
           '<ul>' +
             '<li><a href="index.html">Forensic Evaluations</a></li>' +
             '<li><a href="fees.html">Fee Schedule</a></li>' +
-            '<li><a href="blog.html">Forensic Mindz Blog</a></li>' +
+            '<li><a href="blog.html">Dr. Powers Forensic Mindz Blog</a></li>' +
             '<li><a href="' + SITE.booking + '" target="_blank" rel="noopener">Book an Appointment</a></li>' +
           '</ul>' +
         '</div>' +
